@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+
+    <!-- Font Awesome FREE (only fa-solid / fa-regular / fa-brands styles work here) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <!-- Poppins font, same look as the reference design -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="logo-sec">
+        <div class="logo">Dashboard</div>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <div class="search-bar">
+        <input type="text" placeholder="Search" aria-label="Search" />
+        <button class="search-btn" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+
+      <div class="message">
+        <button class="icon-btn notify" aria-label="Notifications">
+          <i class="fa-solid fa-bell"></i>
+        </button>
+        <div class="user-icon">
+          <i class="fa-solid fa-circle-user"></i>
+        </div>
+      </div>
+    </header>
+
+    <div class="main-container">
+      <div class="nav-container" id="navContainer">
+        <nav class="nav">
+          <div class="nav-upper-options">
+            <a href="#" class="nav-option option1 active">
+              <i class="fa-solid fa-table-cells-large nav-img"></i>
+              <h3>Dashboard</h3>
+            </a>
+
+            <a href="#" class="nav-option option2">
+              <i class="fa-solid fa-newspaper nav-img"></i>
+              <h3>Articles</h3>
+            </a>
+
+            <a href="#" class="nav-option option3">
+              <i class="fa-solid fa-file-circle-exclamation nav-img"></i>
+              <h3>Report</h3>
+            </a>
+
+            <a href="#" class="nav-option option4">
+              <i class="fa-solid fa-building-columns nav-img"></i>
+              <h3>Institution</h3>
+            </a>
+
+            <a href="#" class="nav-option option5">
+              <i class="fa-solid fa-address-book nav-img"></i>
+              <h3>Profile</h3>
+            </a>
+
+            <a href="#" class="nav-option option6">
+              <i class="fa-solid fa-gear nav-img"></i>
+              <h3>Settings</h3>
+            </a>
+
+            <a href="#" class="nav-option logout">
+              <i class="fa-solid fa-right-from-bracket nav-img"></i>
+              <h3>Logout</h3>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="main">
+        <div class="search-bar2">
+          <input type="text" placeholder="Search" aria-label="Search" />
+          <button class="search-btn" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+
+        <div class="box-container">
+          <div class="box box1">
+            <div class="text">
+              <h2 class="topic-heading">60.5k</h2>
+              <h2 class="topic">Article views</h2>
+            </div>
+            <i class="fa-solid fa-eye"></i>
+          </div>
+
+          <div class="box box2">
+            <div class="text">
+              <h2 class="topic-heading">150</h2>
+              <h2 class="topic">Likes</h2>
+            </div>
+            <i class="fa-solid fa-thumbs-up"></i>
+          </div>
+
+          <div class="box box3">
+            <div class="text">
+              <h2 class="topic-heading">320</h2>
+              <h2 class="topic">Comments</h2>
+            </div>
+            <i class="fa-solid fa-comments"></i>
+          </div>
+
+          <div class="box box4">
+            <div class="text">
+              <h2 class="topic-heading">70</h2>
+              <h2 class="topic">Published</h2>
+            </div>
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+        </div>
+
+        <div class="report-container">
+          <div class="report-header">
+            <h1 class="recent-articles">Recent Articles</h1>
+            <button class="view">View All</button>
+          </div>
+
+          <div class="report-body">
+            <div class="report-topic-heading">
+              <h3 class="t-op">Article</h3>
+              <h3 class="t-op">Views</h3>
+              <h3 class="t-op">Comments</h3>
+              <h3 class="t-op">Status</h3>
+            </div>
+
+            <div class="items">
+              <div class="item1">
+                <h3 class="t-op-nextlvl">Article 73</h3>
+                <h3 class="t-op-nextlvl">2.9k</h3>
+                <h3 class="t-op-nextlvl">210</h3>
+                <h3 class="t-op-nextlvl label-tag">Published</h3>
+              </div>
+
+              <div class="item1">
+                <h3 class="t-op-nextlvl">Article 72</h3>
+                <h3 class="t-op-nextlvl">1.5k</h3>
+                <h3 class="t-op-nextlvl">360</h3>
+                <h3 class="t-op-nextlvl label-tag">Published</h3>
+              </div>
+
+              <div class="item1">
+                <h3 class="t-op-nextlvl">Article 71</h3>
+                <h3 class="t-op-nextlvl">1.1k</h3>
+                <h3 class="t-op-nextlvl">150</h3>
+                <h3 class="t-op-nextlvl label-tag">Published</h3>
+              </div>
+
+              <div class="item1">
+                <h3 class="t-op-nextlvl">Article 70</h3>
+                <h3 class="t-op-nextlvl">1.2k</h3>
+                <h3 class="t-op-nextlvl">420</h3>
+                <h3 class="t-op-nextlvl label-tag">Published</h3>
+              </div>
+
+              <div class="item1">
+                <h3 class="t-op-nextlvl">Article 69</h3>
+                <h3 class="t-op-nextlvl">2.6k</h3>
+                <h3 class="t-op-nextlvl">190</h3>
+                <h3 class="t-op-nextlvl label-tag">Published</h3>
+              </div>
+
+              <div class="item1">
+                <h3 class="t-op-nextlvl">Article 68</h3>
+                <h3 class="t-op-nextlvl">1.9k</h3>
+                <h3 class="t-op-nextlvl">390</h3>
+                <h3 class="t-op-nextlvl label-tag">Published</h3>
+              </div>
+
+              <div class="item1">
+                <h3 class="t-op-nextlvl">Article 67</h3>
+                <h3 class="t-op-nextlvl">1.2k</h3>
+                <h3 class="t-op-nextlvl">580</h3>
+                <h3 class="t-op-nextlvl label-tag">Published</h3>
+              </div>
+
+              <div class="item1">
+                <h3 class="t-op-nextlvl">Article 66</h3>
+                <h3 class="t-op-nextlvl">3.6k</h3>
+                <h3 class="t-op-nextlvl">160</h3>
+                <h3 class="t-op-nextlvl label-tag">Published</h3>
+              </div>
+
+              <div class="item1">
+                <h3 class="t-op-nextlvl">Article 65</h3>
+                <h3 class="t-op-nextlvl">1.3k</h3>
+                <h3 class="t-op-nextlvl">220</h3>
+                <h3 class="t-op-nextlvl label-tag">Published</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,135 @@
+/* Tablet and below: sidebar becomes a full-width slide-in menu */
+@media screen and (max-width: 850px) {
+  header {
+    padding: 0 20px;
+  }
+
+  .nav-container {
+    position: fixed;
+    top: var(--header-h);
+    left: -100%;
+    width: 100%;
+    height: calc(100vh - var(--header-h));
+    z-index: 90;
+    transition: left 0.5s ease-in-out;
+  }
+
+  /* on small screens "toggled" means "menu is open" */
+  .nav-container.nav-toggled {
+    left: 0;
+    width: 100%;
+  }
+
+  .nav {
+    width: 100%;
+  }
+
+  .nav-option h3 {
+    font-size: 18px;
+  }
+
+  .search-bar {
+    display: none;
+  }
+
+  .search-bar2 {
+    display: flex;
+    width: 100%;
+    margin-bottom: 40px;
+  }
+
+  .search-bar2 input {
+    border: 2px solid var(--navy);
+    border-right: none;
+  }
+}
+
+/* Phones */
+@media screen and (max-width: 490px) {
+  .message {
+    display: none;
+  }
+
+  .logo-sec {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .nav-option h3 {
+    font-size: 15px;
+  }
+
+  .main {
+    padding: 30px 15px 20px;
+  }
+
+  .box-container {
+    gap: 20px;
+  }
+
+  .report-container {
+    margin-top: 35px;
+    padding: 0 10px 10px;
+  }
+
+  .recent-articles {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .recent-articles {
+    font-size: 17px;
+  }
+
+  .view {
+    width: 60px;
+    height: 27px;
+    font-size: 10px;
+  }
+
+  .report-header {
+    height: 60px;
+    padding: 10px 10px 5px;
+  }
+
+  .search-bar2 input {
+    width: 100%;
+    max-width: 250px;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .recent-articles {
+    font-size: 14px;
+  }
+
+  .view {
+    width: 50px;
+    font-size: 8px;
+  }
+
+  .t-op {
+    font-size: 12px;
+  }
+
+  .t-op-nextlvl {
+    font-size: 10px;
+  }
+
+  .report-body {
+    padding: 10px;
+  }
+
+  .label-tag {
+    width: 70px;
+  }
+
+  .search-btn {
+    width: 40px;
+  }
+}
